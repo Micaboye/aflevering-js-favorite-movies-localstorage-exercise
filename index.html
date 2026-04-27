@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineMaxx Movies</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>CineMaxx Movies</h1>
+    <h2><a href="favorit-movies.html">Favoritfilm</a></h2>
+
+    <form>
+      <label for="category-select">Vælg genre</label>
+      <select id="category-select">
+        <option value="alle">Alle</option>
+        <option value="science-fiction">Science-fiction</option>
+        <option value="action">Action</option>
+        <option value="drama">Drama</option>
+        <option value="comedy">Comedy</option>
+        <option value="horror">Horror</option>
+      </select>
+
+      <label for="gsearch">Søg film</label>
+      <input type="search" id="gsearch" />
+
+      <button type="submit">Søg</button>
+    </form>
+
+    <section id="movies-container"></section>
+
+    <script src="js/movies-script.js"></script>
+  </body>
+</html>

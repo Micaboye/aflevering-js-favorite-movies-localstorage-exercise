@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Centreret overskrift */
+h1,
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Container */
+#movies-container,
+#favorites-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Filmkort */
+article {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Afstand */
+article h2,
+article h3,
+article a {
+  margin-top: 8px;
+}
+
+/* Billeder */
+article img {
+  width: 100%;
+}
+
+/* Stjerne */
+.favorite-btn {
+  font-size: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
